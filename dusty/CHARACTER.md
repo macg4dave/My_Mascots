@@ -5,7 +5,8 @@
 ## Overview
 - **Name:** Dusty
 - **Role:** Ruby's black cat (TillyOS & TillyOS Games mascot)
-- **Personality:** Playful, curious, affectionate, mischievous, and lively
+- **Size:** Small, fluffy cat — **slightly larger and fluffier than Patches**
+- **Personality:** The playful, naughty girl — mischievous, curious, lively, and always the first to jump into boxes, bat at pieces, or cause trouble
 
 ---
 
