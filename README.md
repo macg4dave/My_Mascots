@@ -4,9 +4,11 @@ The official home for **Ruby**, **Dusty**, and **Patches** — the three mascots
 
 ## Meet the Mascots
 
-- **Ruby** — The main character mascot.
-- **Dusty** — Ruby's black cat.
-- **Patches** — The third mascot *(artwork coming soon — add files to [`patches/`](patches/))*.
+- **Ruby** — The main character mascot. See [`ruby/CHARACTER.md`](ruby/CHARACTER.md).
+- **Dusty** — Ruby's black cat. See [`dusty/CHARACTER.md`](dusty/CHARACTER.md).
+- **Patches** — The third mascot *(artwork coming soon — add files to [`patches/`](patches/) and update [`patches/CHARACTER.md`](patches/CHARACTER.md))*.
+
+For generating new AI artwork that stays true to the characters and house art style, see **[STYLE.md](STYLE.md)** and each character's `CHARACTER.md` sheet.
 
 ---
 
@@ -14,9 +16,9 @@ The official home for **Ruby**, **Dusty**, and **Patches** — the three mascots
 
 ```text
 .
-├── ruby/               # Solo Ruby artwork
-├── dusty/              # Solo Dusty transparent PNGs
-├── patches/            # Solo Patches artwork
+├── ruby/               # Solo Ruby artwork + CHARACTER.md
+├── dusty/              # Solo Dusty transparent PNGs + CHARACTER.md
+├── patches/            # Solo Patches artwork + CHARACTER.md
 ├── together/           # Group transparent PNGs (Ruby & Dusty)
 ├── wallpapers/
 │   ├── light/          # 1920x1080 light-mode illustrated wallpapers
@@ -27,6 +29,7 @@ The official home for **Ruby**, **Dusty**, and **Patches** — the three mascots
 ├── mods/
 │   ├── jetsteady/      # Ruby artwork from JetSteady (Stationeers mod)
 │   └── faster-frame-finishing/  # Ruby artwork from Faster Frame Finishing (Stationeers mod)
+├── STYLE.md            # Shared house art style & AI generation guide
 ├── LICENSE             # CC BY-ND 4.0
 └── USAGE.md            # Mascot usage & character guidelines
 ```
