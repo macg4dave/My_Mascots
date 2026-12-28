@@ -35,8 +35,8 @@
 ---
 
 ## Best Reference Images
-- `dusty.png` — Classic sitting portrait (face, eyes, ears, fang, whiskers)
-- `box.png`, `wool.png`, `lick.png` — Playful expressions and poses
+- `dusty.png` — Classic sitting portrait (transparent background, zero props)
+- `dusty-poses.jpg` — Clean 4-pose sheet (pouncing, sitting, surprised, sleeping — zero props)
 - `../games/sprites/run-3.png` — Action/running proportions
 
 ---

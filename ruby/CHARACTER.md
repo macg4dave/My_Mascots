@@ -38,8 +38,9 @@ Do **not** lock Ruby into one outfit or hairstyle — change these naturally to 
 ---
 
 ## Best Reference Images
-- `../together/standing.png` — Default casual outfit & proportions
-- `../together/sitting.png` — Close-up face, freckles, eyes, and mulberry hair colour
+- `ruby-standing.jpg` — Clean solo full-body reference (plain white background, zero props)
+- `ruby-expressions.jpg` — Clean 4-expression sheet (plain white background, zero props)
+- `../together/standing.png` — Default casual outfit alongside Dusty
 - `../mods/jetsteady/rubys-jetpack-adventure.png` — Example of adapting Ruby's outfit to a new setting (space suit)
 
 ---

@@ -6,7 +6,7 @@ The official home for **Ruby**, **Dusty**, and **Patches** — the three mascots
 
 - **Ruby** — The main character mascot. See [`ruby/CHARACTER.md`](ruby/CHARACTER.md).
 - **Dusty** — Ruby's black cat. See [`dusty/CHARACTER.md`](dusty/CHARACTER.md).
-- **Patches** — The third mascot *(artwork coming soon — add files to [`patches/`](patches/) and update [`patches/CHARACTER.md`](patches/CHARACTER.md))*.
+- **Patches** — Ruby's calm, curious cream-and-black patched cat. See [`patches/CHARACTER.md`](patches/CHARACTER.md).
 
 For generating new AI artwork that stays true to the characters and house art style, see **[STYLE.md](STYLE.md)** and each character's `CHARACTER.md` sheet.
 
@@ -48,11 +48,23 @@ For generating new AI artwork that stays true to the characters and house art st
 | :---: |
 | ![Board Game](together/board-game.jpg) |
 
+### Ruby
+
+| Standing Reference | Expressions Sheet |
+| :---: | :---: |
+| ![Ruby Standing](ruby/ruby-standing.jpg) | ![Ruby Expressions](ruby/ruby-expressions.jpg) |
+
+### Patches
+
+| Sitting Reference | Poses Sheet |
+| :---: | :---: |
+| ![Patches Sitting](patches/patches-sitting.jpg) | ![Patches Poses](patches/patches-poses.jpg) |
+
 ### Dusty
 
-| Dusty | Box | Lick |
-| :---: | :---: | :---: |
-| ![Dusty](dusty/dusty.png) | ![Box](dusty/box.png) | ![Lick](dusty/lick.png) |
+| Dusty | Poses Sheet | Box | Lick |
+| :---: | :---: | :---: | :---: |
+| ![Dusty](dusty/dusty.png) | ![Dusty Poses](dusty/dusty-poses.jpg) | ![Box](dusty/box.png) | ![Lick](dusty/lick.png) |
 
 | Plant | Sitting | Wool |
 | :---: | :---: | :---: |

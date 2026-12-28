@@ -18,10 +18,11 @@ This guide defines the shared visual style for **Ruby**, **Dusty**, and **Patche
 
 ## How to Prompt an AI Generator for New Art
 
-1. **Attach 1–2 reference images** of the character(s) from this repo (e.g. `together/standing.png` for Ruby & Dusty, or `dusty/dusty.png` for Dusty).
+1. **Attach 1–2 reference images** of the character(s) from this repo — prefer **clean transparent/plain-background portraits** (`together/standing.png`, `dusty/dusty.png`) over busy scenes, so background props (like potted plants, boxes, or laptops) don't bleed into the new image.
 2. **Paste the character's "AI Prompt Block"** from their `CHARACTER.md` file (`ruby/CHARACTER.md`, `dusty/CHARACTER.md`, or `patches/CHARACTER.md`).
-3. **Describe the new scene, pose, expression, and outfit** — explicitly tell the generator to create a *new* pose/angle rather than repeating the reference pose.
+3. **Describe the new scene, pose, expression, and outfit** — explicitly tell the generator to create a *new* pose/angle and **ignore all background props and scenery** from the reference images.
 4. **Include the standard negative / leave-out rules:**
+   - Do not copy background props or furniture from reference images (no random potted plants, laptops, or boxes unless requested in the prompt).
    - No text, watermarks, or signatures (unless designing a titled banner).
    - No extra limbs, extra tails, or broken hands/paws.
    - Strictly SFW, fully clothed, natural, and wholesome (see [USAGE.md](USAGE.md)).

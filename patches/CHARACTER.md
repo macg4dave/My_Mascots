@@ -33,10 +33,9 @@
 ---
 
 ## Best Reference Images
-- `../wallpapers/light/ruby-and-dusty-box-light.png` — Clear full-body standing/sitting view of Patches alongside Dusty and Ruby
-- `../wallpapers/dark/ruby-and-dusty-pc-build.png` — Clear profile of face patch, collar, and tail
-- `../wallpapers/light/ruby-and-dusty-laptop-light.png` — Close-up face and collar
-- `../wallpapers/dark/ruby-and-dusty-nap-dark.png` — Sleeping curled up next to Dusty
+- `patches-sitting.jpg` — Clean solo sitting reference (plain white background, zero props)
+- `patches-poses.jpg` — Clean 4-pose sheet (sitting, walking, napping, loafing — zero props)
+- `../wallpapers/light/ruby-and-dusty-box-light.png` — Size comparison alongside Dusty and Ruby
 
 ---
 
