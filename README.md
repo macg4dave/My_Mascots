@@ -38,11 +38,15 @@ For generating new AI artwork that stays true to the characters and house art st
 
 ## Gallery
 
-### Together (Ruby & Dusty)
+### Together (Ruby, Dusty & Patches)
 
 | Lap | Petting | Sitting | Standing |
 | :---: | :---: | :---: | :---: |
 | ![Lap](together/lap.png) | ![Petting](together/petting.png) | ![Sitting](together/sitting.png) | ![Standing](together/standing.png) |
+
+| Board Game Night |
+| :---: |
+| ![Board Game](together/board-game.jpg) |
 
 ### Dusty
 
