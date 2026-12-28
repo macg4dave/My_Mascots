@@ -33,6 +33,7 @@
 ---
 
 ## Best Reference Images
+- `patches-360.jpg` — 4-view 360° turnaround (front, 3/4 front, side profile, 3/4 back — plain white background, zero props)
 - `patches-sitting.jpg` — Clean solo sitting reference (plain white background, zero props)
 - `patches-poses.jpg` — Clean 4-pose sheet (sitting, walking, napping, loafing — zero props)
 - `../wallpapers/light/ruby-and-dusty-box-light.png` — Size comparison alongside Dusty and Ruby

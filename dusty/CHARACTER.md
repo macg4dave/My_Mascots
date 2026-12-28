@@ -35,6 +35,7 @@
 ---
 
 ## Best Reference Images
+- `dusty-360.jpg` — 4-view 360° turnaround (front, 3/4 front, side profile, 3/4 back — plain white background, zero props)
 - `dusty.png` — Classic sitting portrait (transparent background, zero props)
 - `dusty-poses.jpg` — Clean 4-pose sheet (pouncing, sitting, surprised, sleeping — zero props)
 - `../games/sprites/run-3.png` — Action/running proportions

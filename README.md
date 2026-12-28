@@ -64,11 +64,19 @@ For generating new AI artwork that stays true to the characters and house art st
 | :---: | :---: |
 | ![Patches Sitting](patches/patches-sitting.jpg) | ![Patches Poses](patches/patches-poses.jpg) |
 
+| 360° Turnaround |
+| :---: |
+| ![Patches 360](patches/patches-360.jpg) |
+
 ### Dusty
 
 | Dusty | Poses Sheet | Box | Lick |
 | :---: | :---: | :---: | :---: |
 | ![Dusty](dusty/dusty.png) | ![Dusty Poses](dusty/dusty-poses.jpg) | ![Box](dusty/box.png) | ![Lick](dusty/lick.png) |
+
+| 360° Turnaround |
+| :---: |
+| ![Dusty 360](dusty/dusty-360.jpg) |
 
 | Plant | Sitting | Wool |
 | :---: | :---: | :---: |
