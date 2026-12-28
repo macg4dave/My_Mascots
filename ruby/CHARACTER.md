@@ -5,7 +5,7 @@
 ## Overview
 - **Name:** Ruby
 - **Role:** Main human mascot (TillyOS, TillyOS Games, and game mods)
-- **Age / Build:** Friendly adult woman, expressive cartoon proportions
+- **Age / Build:** Friendly, curvy adult woman with consistent hourglass proportions (matching `ruby-standing.jpg` and `together/standing.png`)
 - **Personality:** Warm, upbeat, tech-savvy, adventurous, cosy, and approachable
 
 ---
@@ -19,6 +19,7 @@ Keep these consistent so she always looks like the same person, even in complete
 | **Hair Colour** | Rich **mulberry / magenta-purple** with lighter magenta highlights | Thick, wavy texture — *style* is flexible (see below) |
 | **Eyes** | Large, expressive **red-brown / deep burgundy** eyes with thick dark upper eyelashes | Warm, lively gaze |
 | **Face** | Warm light-peach/tan skin, **light freckles** across her cheeks/nose bridge, friendly smile | Keep her facial structure and likeness recognizable |
+| **Build / Proportions** | **Curvy, fuller-figured adult woman** with a natural hourglass silhouette matching `ruby-standing.jpg` and `together/standing.png` | Keep her natural adult bust and curvy figure consistent with the references — do not flatten or slim her down, and do not exaggerate or sexualize her proportions |
 
 ---
 
@@ -38,7 +39,8 @@ Do **not** lock Ruby into one outfit or hairstyle — change these naturally to 
 ---
 
 ## Best Reference Images
-- `ruby-standing.jpg` — Clean solo full-body reference (plain white background, zero props)
+- `ruby-360-styles.jpg` — 4-view 360° turnaround in different outfits, hairstyles, and earrings (best for preventing outfit/hairstyle bleed!)
+- `ruby-standing.jpg` — Clean solo full-body reference in default casual outfit (plain white background, zero props)
 - `ruby-expressions.jpg` — Clean 4-expression sheet (plain white background, zero props)
 - `../together/standing.png` — Default casual outfit alongside Dusty
 - `../mods/jetsteady/rubys-jetpack-adventure.png` — Example of adapting Ruby's outfit to a new setting (space suit)
@@ -48,5 +50,5 @@ Do **not** lock Ruby into one outfit or hairstyle — change these naturally to 
 ## Copy-Paste AI Prompt Block
 
 ```text
-Ruby, an adult woman in clean 2D cel-shaded cartoon illustration style with bold near-black outlines (#0E0810) and upper-left lighting. Keep her core likeness recognizable: thick wavy mulberry-purple hair, large expressive red-brown eyes with dark lashes, warm peach skin with light freckles across her cheeks, and a friendly smile. Adapt her hairstyle, clothing, and accessories naturally to fit the scene and era described in the prompt (her default everyday look is a high ponytail, silver hoop earrings, purple tank top, blue jeans, and purple-and-white sneakers, but change these freely to match the setting). Keep her fully clothed, natural, friendly, and strictly SFW. Create a brand-new pose and scene — do not copy the reference pose.
+Ruby, a friendly, curvy adult woman in clean 2D cel-shaded cartoon illustration style with bold near-black outlines (#0E0810) and upper-left lighting. Keep her core likeness and proportions consistent with the reference images: curvy hourglass adult figure (do not flatten or exaggerate her natural adult proportions), thick wavy mulberry-purple hair, large expressive red-brown eyes with dark lashes, warm peach skin with light freckles across her cheeks, and a friendly smile. Adapt her hairstyle, clothing, and accessories naturally to fit the scene and era described in the prompt (her default everyday look is a high ponytail, silver hoop earrings, purple tank top, blue jeans, and purple-and-white sneakers, but change these freely to match the setting). Keep her fully clothed in normal, well-fitting outfits, natural everyday posture, friendly, and strictly SFW. Create a brand-new pose and scene — do not copy the reference pose.
 ```

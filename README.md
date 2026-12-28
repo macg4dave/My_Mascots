@@ -54,6 +54,10 @@ For generating new AI artwork that stays true to the characters and house art st
 | :---: | :---: |
 | ![Ruby Standing](ruby/ruby-standing.jpg) | ![Ruby Expressions](ruby/ruby-expressions.jpg) |
 
+| 360° Style-Variety Reference Card |
+| :---: |
+| ![Ruby 360 Styles](ruby/ruby-360-styles.jpg) |
+
 ### Patches
 
 | Sitting Reference | Poses Sheet |
