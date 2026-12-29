@@ -25,7 +25,7 @@ For generating new AI artwork that stays true to the characters and house art st
 │   └── dark/           # 1920x1080 dark-mode illustrated wallpapers
 ├── games/
 │   ├── pictures/       # Game-specific illustrations & spritesheets (TillyOS Games)
-│   └── sprites/        # Animation frames (run & jump cycles)
+│   └── sprites/        # Animation frames & poses for games
 ├── mods/
 │   ├── jetsteady/      # Ruby artwork from JetSteady (Stationeers mod)
 │   └── faster-frame-finishing/  # Ruby artwork from Faster Frame Finishing (Stationeers mod)
@@ -104,8 +104,8 @@ For generating new AI artwork that stays true to the characters and house art st
 
 ### Game Assets (`TillyOS_Games`)
 
-- **Pictures & Spritesheets** ([`games/pictures/`](games/pictures/)): `big-fish.png`, `dusty-chase.png`, `dusty.png` (spritesheet), `ruby-treats.png`, `wool.png`, `you-win.png`.
-- **Animation Frames** ([`games/sprites/`](games/sprites/)): `jump-1.png`–`jump-3.png`, `run-1.png`–`run-6.png`.
+- **Pictures & Spritesheets** ([`games/pictures/`](games/pictures/)): `big-fish.png`, `dusty-chase.png`, `dusty.png` (spritesheet), `patches-win.png`, `ruby-treats.png`, `wool.png`, `you-win.png`.
+- **Animation Frames** ([`games/sprites/`](games/sprites/)): `jump-1.png`–`jump-3.png`, `run-1.png`–`run-6.png` (Dusty), `patches-sit.png`, `patches-bat.png`, `patches-chase.png`, `patches-worried.png`, `patches-blink.png`, `patches-windup.png`, `patches-follow.png`, `patches-pounce.png`, `ruby-cheer.png`.
 
 ### Game Mods (`JetSteady` & `faster_frame_finishing`)
 
